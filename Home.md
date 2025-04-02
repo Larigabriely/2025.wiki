@@ -1,0 +1,3 @@
+Welcome to the 2025 wiki!
+
+![](vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a2270726f6a65746f2d696e696369616c227d7d/alura-cursos/site-acessivel/img/4965007.jpg)
